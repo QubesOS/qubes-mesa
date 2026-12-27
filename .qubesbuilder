@@ -1,0 +1,8 @@
+vm:
+  rpm:
+    build:
+    - mesa.spec
+source:
+  files:
+  - url: https://archive.mesa3d.org/mesa-@VERSION@.tar.xz
+    sha512: mesa-@VERSION@.tar.xz.sha512
